@@ -45,6 +45,12 @@ The whole set is in [the paper](docs/gonzalez-voynich-alphabet.pdf) and in [`doc
 | `docs/signs.tsv` | symbol, name, family and typing for all 87 signs |
 | `docs/keyboard.html` | a typing page, with the keys laid out for this script |
 
+## Changes
+
+- **1.001**, 20 December 2026: `a`, `i`, `n` and `u`, and the joined `an`, are redrawn with one shared pen stroke.
+  No name and no key changed.
+- **1.000**, 19 December 2026: first release.
+
 The research behind the alphabet is available on request: vincegonzalez@me.com.
 
 ## Licence and citation
@@ -55,7 +61,7 @@ The font is under the [SIL Open Font License 1.1](OFL.txt). The documents, table
 If you use the alphabet or the font in academic work, please cite the paper:
 
 > Gonzalez, V. (2026). *The Gonzalez Voynich Alphabet: the signs of Beinecke MS 408, named by their pen
-> strokes and typed by their shape* (Version 1.0). F-Keys Creative.
+> strokes and typed by their shape* (Version 1.1). F-Keys Creative.
 > https://doi.org/10.5281/zenodo.25425095
 
 ---
