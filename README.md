@@ -49,6 +49,9 @@ The whole set is in [the paper](docs/gonzalez-voynich-alphabet.pdf) and in [`doc
 
 ## Changes
 
+- **1.003**, 22 December 2026: the left head of the two-legged gallows is drawn as the pointed head of the `4`, as the
+  ink has it; before, it was a round loop. This changes `t`, `p`, `cth`, `cph` and the ten signs built on them.
+  No key, join or name changed.
 - **1.002**, 20 December 2026: `m`, `r`, `x`, `K` and the signs with an `i` on a bench are redrawn with the stroke that
   `a`, `i`, `n` and `u` share. Two of them are corrected: `iph` and `ifh` now have their lower bar, and the right leg
   stops above the bench. A curled quote (’) types the same sign as `'`. One name changed: `r` was Arch-hook (AH)
