@@ -71,8 +71,8 @@ The font is under the [SIL Open Font License 1.1](OFL.txt). The documents, table
 If you use the alphabet or the font in academic work, please cite the paper:
 
 > Gonzalez, V. (2026). *The Gonzalez Voynich Alphabet: the signs of Beinecke MS 408, named by their pen
-> strokes and typed by their shape* (Version 1.2). F-Keys Creative.
-> https://doi.org/10.5281/zenodo.25462965
+> strokes and typed by their shape* (Version 1.3). F-Keys Creative.
+> https://doi.org/10.5281/zenodo.25543739
 
 ---
 
